@@ -1,0 +1,25 @@
+username,timestamp,success,error,account
+capilano_community_services,2025-12-16T12:56:50.306889,False,Could not find compose button,2
+ii_gopu_nana_ii,2025-12-16T12:57:44.056505,False,Could not find compose button,2
+john124846,2025-12-16T12:57:44.913859,False,"Page.goto: Target page, context or browser has been closed",2
+zee_btp_,2025-12-16T12:57:45.729933,False,"Page.goto: Target page, context or browser has been closed",2
+silent__choudhary0010,2025-12-16T12:57:46.587685,False,"Page.goto: Target page, context or browser has been closed",2
+karen_naliaka,2025-12-16T12:57:47.431384,False,"Page.goto: Target page, context or browser has been closed",2
+thais_quinguri,2025-12-16T12:57:48.283338,False,"Page.goto: Target page, context or browser has been closed",2
+sherin.daily,2025-12-16T12:57:49.109923,False,"Page.goto: Target page, context or browser has been closed",2
+gavaale31,2025-12-16T12:57:50.016191,False,"Page.goto: Target page, context or browser has been closed",2
+juliuscentral,2025-12-16T12:57:50.822080,False,"Page.goto: Target page, context or browser has been closed",2
+capilano_community_services,2025-12-16T13:00:25.275945,False,Could not find compose button,2
+ii_gopu_nana_ii,2025-12-16T13:01:36.236547,False,Could not find compose button,2
+john124846,2025-12-16T13:01:37.054302,False,"Page.goto: Target page, context or browser has been closed",2
+zee_btp_,2025-12-16T13:01:37.869195,False,"Page.goto: Target page, context or browser has been closed",2
+silent__choudhary0010,2025-12-16T13:01:38.683728,False,"Page.goto: Target page, context or browser has been closed",2
+karen_naliaka,2025-12-16T13:01:39.502006,False,"Page.goto: Target page, context or browser has been closed",2
+capilano_community_services,2025-12-16T13:02:22.059545,True,,2
+ii_gopu_nana_ii,2025-12-16T13:03:46.788842,True,,2
+john124846,2025-12-16T13:05:05.157939,True,,2
+zee_btp_,2025-12-16T13:06:32.883617,True,,2
+silent__choudhary0010,2025-12-16T13:07:54.388273,False,"Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to ""https://www.instagram.com/direct/inbox/"", waiting until ""domcontentloaded""
+",2
